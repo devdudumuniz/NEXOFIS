@@ -7,11 +7,4 @@ coverage/
 .env*
 !.env.example
 data/
-private_evidence/
-*.db
-*.sqlite
-*.sqlite3
-*-wal
-*-shm
-Administrador12@.*
-.playwright-cli/
+
